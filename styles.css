@@ -1,0 +1,165 @@
+/* General Body Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+}
+
+/* Quiz Container Styling */
+#quiz-container {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.52);
+    padding: 40px;
+    text-align: center;
+}
+
+/* Header and Progress Bar */
+#header {
+    margin-bottom: 30px;
+}
+
+#quiz-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #4a5568;
+    margin-bottom: 20px;
+}
+
+#progress-text {
+    font-size: 1rem;
+    color: #718096;
+    margin-bottom: 10px;
+}
+
+#progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #e2e8f0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#progress-bar-full {
+    height: 100%;
+    width: 0%; /* Will be updated by JS */
+    background: linear-gradient(90deg, #8B5CF6 0%, #EC4899 100%);
+    transition: width 0.5s ease-in-out;
+}
+
+/* Question Text */
+#question-text {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 30px;
+    min-height: 70px; /* Prevents layout shift */
+}
+
+/* Answer Options */
+#answer-options {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.answer-label {
+    display: block;
+    background-color: #f7fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+    text-align: left;
+}
+
+.answer-label:hover {
+    border-color: #8B5CF6;
+    background-color: #f2eefd;
+}
+
+/* Hide the actual radio button */
+.radio-btn {
+    display: none;
+}
+
+/* Style for selected answer */
+.radio-btn:checked + .answer-label {
+    background-color: #8B5CF6;
+    border-color: #8B5CF6;
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+}
+
+/* Controls and Feedback */
+#controls {
+    margin-top: 30px;
+    min-height: 80px; /* Prevents layout shift */
+}
+
+#feedback-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    min-height: 25px; /* Prevents layout shift */
+}
+
+.final-score {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+/* Buttons */
+#submit-btn, #next-btn {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(90deg, #8B5CF6 0%, #EC4899 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#submit-btn:hover, #next-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.3);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+footer a {
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

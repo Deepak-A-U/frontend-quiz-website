@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Fundamentals Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="quiz-container">
+            <div id="header">
+                <h1 id="quiz-title">Frontend Fundamentals Quiz</h1>
+                <div id="progress">
+                    <p id="progress-text">Question 1 of 10</p>
+                    <div id="progress-bar">
+                        <div id="progress-bar-full"></div>
+                    </div>
+                </div>
+            </div>
+            <h2 id="question-text">Question text goes here</h2>
+            <ul id="answer-options">
+                <!-- Options will be dynamically inserted here -->
+            </ul>
+            <div id="controls">
+                <p id="feedback-text"></p>
+                <button id="submit-btn">Submit</button>
+                <button id="next-btn" style="display: none;">Next</button>
+            </div>
+        </div>
+        <footer>
+            <p>Built by Deepak A U - <a href="https://github.com/Deepak-A-U" target="_blank">View on GitHub</a></p>
+        </footer>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>
